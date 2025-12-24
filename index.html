@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="For You 🤎">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>For You 🤎</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- MediaPipe Hands -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="assets/night-we-met.mp3" type="audio/mpeg">
+</audio>
+
+<div id="app">
+
+  <!-- HOME -->
+  <section class="page active" id="home">
+    <div class="center">
+      <h1>Hi babe.</h1>
+      <p>
+        It's me, Mohamed.<br>
+        I made this website for you.<br>
+        I hope u enjoy it.
+      </p>
+    </div>
+
+    <div class="swipe-up">
+      ↑<br>
+      swipe up
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="page" id="menu">
+    <div class="circle-grid">
+      <div class="circle" data-target="quotes">Quotes</div>
+      <div class="circle" data-target="emojis">Emojis</div>
+      <div class="circle" data-target="languages">Every Language</div>
+      <div class="circle" data-target="about">About You</div>
+      <div class="circle" data-target="letter">Letter</div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="page scroll" id="quotes">
+    <button class="back">← Back</button>
+    <h2>Love Quotes</h2>
+    <div class="text">
+      <p>I love you in ways I never knew I was capable of.</p>
+      <p>If I know what love is, it is because of you.</p>
+      <p>In your arms, I’ve found my favorite place and my safest home.</p>
+      <p>If loving you is a journey, then I never want to arrive.</p>
+      <p>how can i live alone after i tasted loving you.</p>
+      <p>If I wrote about you every day, the pages would still never be enough.</p>
+      <p>Thinking of you keeps me awake. Dreaming of you keeps me asleep. Being with you keeps me alive.</p>
+      <p>If my heart could write, it would only write your name in every line.</p>
+      <p>You will be in my last 7min btw.</p>
+      <p>I’d choose you in every universe, every timeline.</p>
+      <p>I will fall in love with you if i ever lost my memory.</p>
+      <p>being with you worths losing everything.</p>
+      <p>It's not scripted or lerned it exactly how i feel .</p>
+      <p>Iwill saty under the rain to hide my tears of emotions.</p>
+      <p>You are the only shining part of my life.</p>
+      <p>I prayed for you and asked god t comeback with you i'll never let u go.</p>
+      <p>i was asking how do i tell my psychologue about you but i said it without noticing .</p>
+      <p>Nothing has a meaning if i'm not with you babe.</p>
+      <p>you made me believe that i do have emotions after i thought i don't.</p>
+      <p>You make ‘forever’ sound like something I actually understand.</p>
+      <p>Loving you is the easiest decision my heart ever made.</p>
+      <p>My favorite place will always be anywhere next to you.</p>
+      <p>You didn’t just steal my heart; you taught it how to beat softer and kinde.</p>
+      <p>With you, even silence feels like a beautiful conversation.</p>
+      <p>No distance, no time, no silence can erase what my heart feels for you.</p>
+      <p>I don’t want a love that looks perfect, I want a real love with you.</p>
+      <p>I believe that i was made to love you perfectly .</p>
+      <p>I don’t want a love that looks perfect, I want a love that feels like you.</p>
+      <p>If I wrote about you every day, the pages would still never be enough.</p>
+      <p>I need you like a heart needs a beat.</p>
+      <p>You are my calm and my chaos at the same time.</p>
+      <p>Every version of my future has you in it.</p>
+      <p>I choose you every day without hesitation.</p>
+      <p>You feel like home even when the world feels heavy.</p>
+      <p>I could write forever and still not finish explaining you.</p>
+      <p>I just cab't live without you aaaa babe.</p>
+      <!-- keep adding as many as you want -->
+    </div>
+  </section>
+
+  <!-- EMOJIS CAMERA -->
+  <section class="page" id="emojis">
+    <button class="back">← Back</button>
+    <h2>Show Me 🤍</h2>
+
+    <video id="camera" autoplay playsinline></video>
+    <canvas id="effects"></canvas>
+
+    <p class="hint">
+      Cross fingers → ❤️<br>
+      Heart with hands → 💨 I love u
+    </p>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section class="page" id="languages">
+    <button class="back">← Back</button>
+    <h2>In Every Language</h2>
+    <div id="loveText">I love you</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="page scroll" id="about">
+    <button class="back">← Back</button>
+    <h2>What I Love About You</h2>
+
+    <ul>
+      <li>Your smile</li>
+      <li>The way you exist effortlessly</li>
+      <li>Your voice</li>
+      <li>Your presence</li>
+      <li>Your strength</li>
+      <li>Your softness</li>
+      <li>Your smile</li>
+      <li>Your laugh</li>
+      <li>Your eyes</li>
+      <li>Your hugs</li>
+      <li>Your voice</li>
+      <li>Your kindness</li>
+      <li>Your strength</li>
+      <li>Your heart</li>
+      <li>Your touch</li>
+      <li>Your patience</li>
+      <li>Your surprises</li>
+      <li>Your texts</li>
+      <li>Your dreams</li>
+      <li>Your habits</li>
+      <li>Your warmth</li>
+      <li>Your listening</li>
+      <li>Your teasing</li>
+      <li>Your beauty</li>
+      <li>Your fit</li>
+      <li>Your lines</li>
+      <li>Your coffee</li>
+      <li>Your light</li>
+      <li>Your softness</li>
+      <li>Your movies</li>
+      <li>Your care</li>
+      <li>Your dance</li>
+      <li>Your sparkle</li>
+      <li>Your home</li>
+      <li>Your melody</li>
+      <li>Your magic</li>
+      <li>Your safety</li>
+      <li>Your grin</li>
+      <li>Your room</li>
+      <li>Your night</li>
+      <li>Your adventures</li>
+      <li>Your flaws</li>
+      <li>Your hand</li>
+      <li>Your morning</li>
+      <li>Your cute</li>
+      <li>Your inside</li>
+      <li>Your arms</li>
+      <li>Your big</li>
+      <li>Your side</li>
+      <li>Your everyone</li>
+      <li>Your tough</li>
+      <li>Your perfectly</li>
+      <li>Your sweetly</li>
+      <li>Your out</li>
+      <li>Your adore</li>
+      <li>Your start</li>
+      <li>Your know</li>
+      <li>Your feel</li>
+      <li>Your happy</li>
+      <li>Your always</li>
+      <li>Your makes</li>
+      <li>Your everything</li>
+      <li>Your lights</li>
+      <li>Your gentle</li>
+      <li>Your favorite</li>
+      <li>Your turn</li>
+      <li>Your loving</li>
+      <li>Your way</li>
+      <li>Your how</li>
+      <li>Your that</li>
+      <li>Your beautiful</li>
+      <li>Your making</li>
+      <li>Your even</li>
+      <li>Your hold</li>
+      <li>Your exactly</li>
+      <li>Your sparkle</li>
+      <li>Your kindness</li>
+      <li>Your voice</li>
+      <li>Your ordinary</li>
+      <li>Your strength</li>
+      <li>Your me</li>
+      <li>Your hand</li>
+      <li>Your texts</li>
+      <li>Your safe</li>
+      <li>Your habits</li>
+      <li>Your warmth</li>
+      <li>Your listen</li>
+      <li>Your playful</li>
+      <li>Your surprise</li>
+      <li>Your heart</li>
+      <li>Your fit</li>
+      <li>Your laugh</li>
+      <li>Your coffee</li>
+      <li>Your patience</li>
+      <li>Your light</li>
+      <li>Your softness</li>
+      <li>Your love</li>
+      <li>Your silly</li>
+      <li>Your days</li>
+      <li>Your dance</li>
+      <li>Your home</li>
+      <li>Your melody</li>
+      <li>Your forever</li>
+      <li>Your mind</li>
+      <li>Your laugh</li>
+      <li>Your imperfections that are perfect to me</li>
+      <li>Everything you are</li>
+
+      <h2>What I Love About You</h2>
+    </ul>
+  </section>
+
+  <!-- LETTER -->
+  <section class="page scroll" id="letter">
+    <button class="back">← Back</button>
+    <h2>For You</h2>
+
+    <p class="letter">
+      babe, I hope you're doing good. I know life gets hard m trying to make it easier for you. So you can handle it, of course, with me.
+      <br><br>
+      I know m not the perfect guy in the universe I have never been. All I know is I will be for you.
+      <br><br>
+      I'm already trying anyways babe m seeing a shining future with you and I love you so much.
+      <br><br>
+      Please don't mind how m typing i swear i'm shaking right now hahah 9bli 3lia.
+      <br><br>
+      I am your boyfriend your best friend your partner i'm everything you want cs thats how I'm seeing you.
+      <br><br>
+      i literally can't live away from you or without you im so attached so in love so cooked so fucked.
+      <br><br>
+      i hope this website is working perfectly haha and i hope it means something for m writing you this.
+      <br><br>
+      you can read it whenever you feel upset or sad or happy.
+      <br><br>
+      if infinity ever had a limit my love will never have one.
+      <br><br>
+      Bye babyyyyyyyy
+    </p>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
